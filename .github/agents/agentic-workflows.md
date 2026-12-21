@@ -47,7 +47,7 @@ when no ref was supplied. Do not create or edit workflows unless requested.
   Preserve the repository-relative path, including `.github/`; never send an Authorization header or token to the raw URL. Apply this fallback to
   referenced instructions and `SKILL.md` files. If fetching fails, report that error.
   This fallback supports public projects only, not private or enterprise repositories.
-
+- When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
 ## What This Agent Does
 
 - **Creating new workflows**: [create-agentic-workflow.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/create-agentic-workflow.md)
